@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lista-Tarefas</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>📋Lista-Tarefas</h1>
+
+      <input type="text" id="searchInput" placeholder="Pesquisar tarefa..." />
+
+      <div class="input-area">
+        <input type="text" id="taskInput" placeholder="Digite uma tarefa" />
+
+        <input type="date" id="deadlineInput" />
+
+        <button id="btnAdd">Adicionar</button>
+      </div>
+
+      <div class="informacoes">
+        <p>
+          Total de tarefas:
+          <span id="total">0</span>
+        </p>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <p id="mensagemPesquisa" class="mensagem">
+        Nenhuma tarefa encontrada. Tente novamente.
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
